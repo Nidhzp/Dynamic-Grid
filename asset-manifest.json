@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Dynamic-Grid/static/css/main.674eaa49.css",
+    "main.js": "/Dynamic-Grid/static/js/main.a84b6340.js",
+    "index.html": "/Dynamic-Grid/index.html",
+    "main.674eaa49.css.map": "/Dynamic-Grid/static/css/main.674eaa49.css.map",
+    "main.a84b6340.js.map": "/Dynamic-Grid/static/js/main.a84b6340.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.674eaa49.css",
+    "static/js/main.a84b6340.js"
+  ]
+}
